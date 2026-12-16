@@ -20,7 +20,7 @@ spec:
     spec:
       containers:
         - name: users-service
-          image: ghcr.io/GrigoryAppSecDev/users-service:latest
+          image: ghcr.io/ib/users-service:latest
           imagePullPolicy: Always
           ports:
             - containerPort: 8001

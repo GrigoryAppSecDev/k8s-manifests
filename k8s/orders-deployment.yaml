@@ -20,7 +20,7 @@ spec:
     spec:
       containers:
         - name: orders-service
-          image: ghcr.io/GrigoryAppSecDev/orders-service:latest
+          image: ghcr.io/ib/orders-service:latest
           imagePullPolicy: Always
           ports:
             - containerPort: 8002
