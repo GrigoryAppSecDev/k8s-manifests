@@ -20,7 +20,7 @@ spec:
     spec:
       containers:
         - name: users-service
-          image: ghcr.io/ib/users-service:latest
+          image: ghcr.io/GrigoryAppSecDev/users-service:latest
           imagePullPolicy: Always
           ports:
             - containerPort: 8001
@@ -55,4 +55,4 @@ spec:
     app: users-service
   ports:
     - port: 8001
-      targetPort: 8001
+      iargetPort: 8001
