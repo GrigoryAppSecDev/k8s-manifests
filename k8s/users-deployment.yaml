@@ -55,4 +55,4 @@ spec:
     app: users-service
   ports:
     - port: 8001
-      iargetPort: 8001
+      targetPort: 8001
